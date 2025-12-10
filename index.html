@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siklus & Mood Tracker Syakira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>💖 Syakira's Mood Tracker 🌙</h1>
+        <p>Catatan Siklus dan Penguatan Mood Harian</p>
+    </header>
+
+    <main class="container">
+        <section class="card current-phase">
+            <h2>🩸 Fase Saat Ini</h2>
+            <div id="cycle-display">
+                <p class="phase-name">Menstruasi</p>
+                <p id="day-counter">Memuat...</p> 
+                <div class="emoji-animation">🐱</div>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="menstruation-progress"></div>
+            </div>
+            <p class="description">Fase ini dimulai 10 Desember. Waktunya istirahat dan self-care!</p>
+        </section>
+
+        <section class="card mood-tips">
+            <h2>✨ Jaga Mood Tetap Baik</h2>
+            <ul id="mood-list">
+                <li><span class="tip-icon">🍣</span> Minum air hangat dan batasi kafein.</li>
+                <li><span class="tip-icon">🧘‍♀️</span> Lakukan peregangan ringan atau meditasi 10 menit.</li>
+                <li><span class="tip-icon">🛌</span> Prioritaskan tidur berkualitas (tidur yang cukup).</li>
+                <li><span class="tip-icon">🍫</span> Konsumsi makanan yang mengandung magnesium (cokelat hitam!).</li>
+            </ul>
+        </section>
+
+        <section class="card image-input-section">
+            <h2>🖼️ Gambar Dua Sejoli</h2>
+            <div id="image-preview-container">
+                <img id="developer-image" src="kirun.jpg" alt="Gambar Pilihan Developer" style="max-width: 100%; max-height: 150px; border-radius: 5px;">
+            </div>
+        </section>
+
+        <section class="card music-player-section">
+            <h2>🎵 Musik Relaksasi</h2>
+            <audio id="audio-player" controls style="width: 100%; margin-top: 10px;">
+                <source src="Syakira Nazla.mp3" type="audio/mp3">
+                Browser Anda tidak mendukung elemen audio.
+            </audio>
+            <p class="description">SEMANGAT MENJALANI FASE MENSTRUASI DI HARI PERTAMA SAYANGGG.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Dibuat dengan 💖 | Desember 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

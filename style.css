@@ -1,0 +1,164 @@
+:root {
+    --pink-light: #fbebf7;
+    --pink-main: #ff84a3;
+    --pink-dark: #cc5c77;
+    --bg-color: #fff0f5;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--bg-color);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--pink-main);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+/* LAYOUT RESPONSIVE */
+.container {
+    display: grid;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    
+    /* Layout untuk Desktop */
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-areas: 
+        "phase tips"
+        "image music";
+}
+
+/* Layout untuk Mobile */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "phase"
+            "tips"
+            "image"
+            "music";
+    }
+}
+
+/* KARTU UMUM */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(255, 132, 163, 0.2);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: var(--pink-dark);
+    border-bottom: 2px solid var(--pink-light);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* STYLE FASE SIKLUS */
+.current-phase { grid-area: phase; text-align: center; }
+.phase-name {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--pink-main);
+}
+#day-counter {
+    font-size: 1.2em;
+    margin: 5px 0 15px;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+    background: var(--pink-light);
+    border-radius: 5px;
+    height: 15px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+.progress-bar {
+    height: 100%;
+    width: 20%; /* Akan diatur oleh JS */
+    background-color: var(--pink-dark);
+    transition: width 0.5s ease-in-out;
+}
+
+/* STYLE MOOD TIPS */
+.mood-tips { grid-area: tips; }
+#mood-list {
+    list-style: none;
+    padding: 0;
+}
+#mood-list li {
+    margin-bottom: 10px;
+    background-color: var(--pink-light);
+    padding: 10px;
+    border-radius: 8px;
+}
+.tip-icon {
+    font-size: 1.2em;
+    margin-right: 8px;
+}
+
+/* STYLE IMAGE INPUT (Developer Input) */
+.image-input-section { 
+    grid-area: image; 
+    text-align: center;
+}
+#image-preview-container {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#developer-image {
+    max-width: 100%;
+    max-height: 200px; 
+    object-fit: contain;
+}
+
+/* STYLE MUSIC PLAYER */
+.music-player-section { grid-area: music; }
+
+/* ANIMASI LUCU */
+.emoji-animation {
+    font-size: 3em;
+    animation: bounce 1.5s infinite;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-15px);
+    }
+    60% {
+        transform: translateY(-7px);
+    }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background-color: var(--pink-dark);
+}
